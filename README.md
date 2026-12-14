@@ -4,7 +4,7 @@
 
 Archived reconstruction of **Extremities Quarterly**, using the Wayback Machine capture from January 26, 2018.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/extremitiesquarterly.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 ## Project files
 
