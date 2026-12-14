@@ -1,0 +1,35 @@
+{
+  "expected": 19,
+  "downloaded": 18,
+  "failed": 1,
+  "digest_verified": 18,
+  "digest_unavailable": 1,
+  "digest_failed": 0,
+  "external_captures": 0,
+  "missing_for_snapshot_strategy": [],
+  "missing_resources": 14,
+  "warc_records": 0,
+  "failures": [
+    {
+      "capture": {
+        "urlkey": "com,extremitiesquarterly)/",
+        "timestamp": "20211019144052",
+        "original": "https://extremitiesquarterly.com/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "EYZOZJZGHZVEMWGOYZ7OOJIT5WDMJGEH",
+        "length": "866",
+        "source": "scope",
+        "depth": 0
+      },
+      "cache_path": "ef4ff583d6ba75628942fb7c920fb51c8296958a1d899d64edc9c28ac39940f3.body",
+      "response_headers": {},
+      "response_status": 0,
+      "raw_size": 0,
+      "decoded_size": 0,
+      "digest_verified": null,
+      "error": "[WinError 5] Access is denied: 'Z:\\\\Work Z\\\\HIMYM SITES PRESERVED\\\\Extractor\\\\extremitiesquarterly_2022\\\\.wayback-state.json.tmp' -> 'Z:\\\\Work Z\\\\HIMYM SITES PRESERVED\\\\Extractor\\\\extremitiesquarterly_2022\\\\.wayback-state.json'"
+    }
+  ],
+  "integrity_failures": []
+}

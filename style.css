@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: #669966;
+}
+
+body {
+  margin: 0;
+  color: #000;
+  background: #669966;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.site {
+  width: 920px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.site-header {
+  position: relative;
+  width: 100%;
+  padding: 0 5px;
+}
+
+.title-bar {
+  display: block;
+  width: 910px;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+.image-navigation a {
+  position: absolute;
+  top: 87px;
+  display: block;
+  height: 30px;
+}
+
+.home-link {
+  left: 325px;
+  width: 70px;
+}
+
+.featured-link {
+  left: 395px;
+  width: 135px;
+}
+
+.activities-link {
+  left: 530px;
+  width: 130px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 260px 400px 260px;
+  min-height: 770px;
+}
+
+.left-column,
+.right-column {
+  padding: 10px;
+  background: url("assets/images/background_2.jpg") repeat;
+}
+
+.left-panel,
+.right-panel {
+  min-height: 100%;
+  padding: 10px;
+  background: url("assets/images/background_3.jpg") repeat;
+}
+
+.left-panel {
+  min-height: 470px;
+  text-align: center;
+}
+
+.featured-image {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 0;
+}
+
+.image-caption {
+  margin-top: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.story-column {
+  min-width: 0;
+  padding: 10px;
+  background: url("assets/images/background_1.jpg") repeat;
+}
+
+.story-panel {
+  min-height: 750px;
+  padding: 1px 10px 10px;
+}
+
+.story-panel h1 {
+  margin-top: 0.67em;
+}
+
+.story-panel p {
+  line-height: normal;
+}
+
+.right-panel {
+  min-height: 750px;
+  padding: 10px;
+}
+
+.right-panel h2 {
+  margin-top: 0.83em;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    padding: 0;
+  }
+
+  .image-navigation a {
+    display: none;
+  }
+
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .left-column,
+  .right-column,
+  .story-column {
+    min-height: 0;
+  }
+
+  .left-panel,
+  .right-panel,
+  .story-panel {
+    min-height: 0;
+  }
+
+  .left-panel {
+    padding: 16px;
+  }
+
+  .featured-image {
+    width: min(220px, 100%);
+  }
+}

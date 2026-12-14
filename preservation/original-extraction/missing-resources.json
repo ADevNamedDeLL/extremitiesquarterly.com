@@ -1,0 +1,86 @@
+[
+  {
+    "url": "http://en.wikipedia.org/wiki/Lorenzo_von_Matterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://extremitiesquarterly.com/images/transparent copy 2.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://extremitiesquarterly.com:80/favicon.ico",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://extremitiesquarterly.com:80/images/lvm_extreme_man.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://extremitiesquarterly.com:80/images/title_bar.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://extremitiesquarterly.com:80/images/transparent copy 2.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com/images/transparent copy 2.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.extremitiesquarterly.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com:80/favicon.ico",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com:80/images/lvm_extreme_man.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com:80/images/title_bar.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com:80/images/transparent copy 2.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.extremitiesquarterly.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.myspace.com/lorenzovonmatterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://extremitiesquarterly.com:80/",
+    "depth": 1
+  }
+]

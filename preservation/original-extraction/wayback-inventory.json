@@ -1,0 +1,242 @@
+{
+  "config": {
+    "url": "https://www.extremitiesquarterly.com/",
+    "output": "extremitiesquarterly_2022",
+    "timestamp": "20220830202012",
+    "strategy": "nearest",
+    "from_timestamp": null,
+    "to_timestamp": null,
+    "scope_type": "domain",
+    "scope": null,
+    "statuses": [
+      "200",
+      "3xx"
+    ],
+    "mime_types": [],
+    "exclude_mime_types": [],
+    "all_timestamps": false,
+    "external_hosts": [],
+    "external_depth": 0,
+    "external_budget": 0,
+    "discover_javascript": true,
+    "verify_digests": true,
+    "export_warc": false,
+    "workers": 1,
+    "delay": 0.75,
+    "page_size": 5000,
+    "inventory_only": false
+  },
+  "capture_records": 19,
+  "captures": [
+    {
+      "urlkey": "com,extremitiesquarterly)/images/title_bar.jpg",
+      "timestamp": "20171014052733",
+      "original": "http://extremitiesquarterly.com/images/title_bar.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "66SLVGDWJVZO2FERTNDF72TMPMIDWBGU",
+      "length": "23270",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/transparent%20copy%202.gif",
+      "timestamp": "20171014053226",
+      "original": "http://extremitiesquarterly.com/images/transparent%20copy%202.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "RHMGS4CPFSBVL7RGZDPCTG44TRA7DJK5",
+      "length": "725",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/background_2.jpg",
+      "timestamp": "20171014053323",
+      "original": "http://extremitiesquarterly.com/images/background_2.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "2LR7WXPHPW7GBMTZP2B5FFJJYPHJATR6",
+      "length": "5881",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/background_1.jpg",
+      "timestamp": "20171014053505",
+      "original": "http://extremitiesquarterly.com/images/background_1.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "XKNA4XCAJ7IJQGVIJXONALSYIGHXKFRE",
+      "length": "4478",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/lvm_extreme_man.jpg",
+      "timestamp": "20171014053854",
+      "original": "http://extremitiesquarterly.com/images/lvm_extreme_man.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "AD25UOXQGPVHMQGVZDBC6JI3EYRNU3TO",
+      "length": "119560",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/",
+      "timestamp": "20200209215232",
+      "original": "http://extremitiesquarterly.com:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "IVQKLLTNAW5GOVL6QXPY5PYXRN3KSEVB",
+      "length": "2561",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/",
+      "timestamp": "20200808222022",
+      "original": "http://www.extremitiesquarterly.com:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "IVQKLLTNAW5GOVL6QXPY5PYXRN3KSEVB",
+      "length": "2560",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/",
+      "timestamp": "20211019144052",
+      "original": "https://extremitiesquarterly.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "EYZOZJZGHZVEMWGOYZ7OOJIT5WDMJGEH",
+      "length": "866",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/background_3.jpg",
+      "timestamp": "20220110081821",
+      "original": "http://extremitiesquarterly.com/images/background_3.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "47ARVEHTZQDBYYHI6CWEAJF5F65XMPQ6",
+      "length": "3575",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/favicon.ico",
+      "timestamp": "20220117192803",
+      "original": "http://extremitiesquarterly.com/favicon.ico",
+      "mimetype": "image/x-icon",
+      "statuscode": "200",
+      "digest": "7JUXNWDXYS44DHRR747C7Q265JFA4KQV",
+      "length": "1289",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/background_2.jpg",
+      "timestamp": "20220515041901",
+      "original": "http://www.extremitiesquarterly.com/images/background_2.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "2LR7WXPHPW7GBMTZP2B5FFJJYPHJATR6",
+      "length": "6057",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/title_bar.jpg",
+      "timestamp": "20220515041902",
+      "original": "http://www.extremitiesquarterly.com/images/title_bar.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "66SLVGDWJVZO2FERTNDF72TMPMIDWBGU",
+      "length": "23449",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/transparent%20copy%202.gif",
+      "timestamp": "20220515041902",
+      "original": "http://www.extremitiesquarterly.com/images/transparent%20copy%202.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "RHMGS4CPFSBVL7RGZDPCTG44TRA7DJK5",
+      "length": "893",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/background_3.jpg",
+      "timestamp": "20220515041903",
+      "original": "http://www.extremitiesquarterly.com/images/background_3.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "47ARVEHTZQDBYYHI6CWEAJF5F65XMPQ6",
+      "length": "3749",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/lvm_extreme_man.jpg",
+      "timestamp": "20220515041903",
+      "original": "http://www.extremitiesquarterly.com/images/lvm_extreme_man.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "AD25UOXQGPVHMQGVZDBC6JI3EYRNU3TO",
+      "length": "119749",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/",
+      "timestamp": "20220530214200",
+      "original": "http://www.extremitiesquarterly.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "DN3HJLLGVTN6YAABHKGTE4IBRG6QZMYJ",
+      "length": "2922",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/",
+      "timestamp": "20220809232646",
+      "original": "http://extremitiesquarterly.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "IVQKLLTNAW5GOVL6QXPY5PYXRN3KSEVB",
+      "length": "2884",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/images/background_1.jpg",
+      "timestamp": "20220830202125",
+      "original": "http://www.extremitiesquarterly.com/images/background_1.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "XKNA4XCAJ7IJQGVIJXONALSYIGHXKFRE",
+      "length": "4485",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,extremitiesquarterly)/favicon.ico",
+      "timestamp": "20220830203136",
+      "original": "http://www.extremitiesquarterly.com/favicon.ico",
+      "mimetype": "image/x-icon",
+      "statuscode": "200",
+      "digest": "7JUXNWDXYS44DHRR747C7Q265JFA4KQV",
+      "length": "1289",
+      "source": "scope",
+      "depth": 0
+    }
+  ],
+  "missing_for_snapshot_strategy": []
+}
