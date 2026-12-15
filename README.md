@@ -14,7 +14,7 @@ Archived reconstruction of **Extremities Quarterly**, using the Wayback Machine 
 - `favicon.ico` — recovered site favicon.
 - `preservation/original-extraction/` — original captured HTML variants, recovered assets, and extraction metadata.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or start a local server from this directory:
 
